@@ -4,7 +4,7 @@
 
 // ── EmailJS Init ──
 (function () {
-  emailjs.init({ publicKey: "YOUR_EMAILJS_PUBLIC_KEY" });
+  emailjs.init({ publicKey: "TWpQ-zENXGGMzDMFd" });
 })();
 
 // ── Custom Cursor ──
